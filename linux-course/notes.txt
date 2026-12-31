@@ -1,0 +1,4 @@
+Linux
+Ubuntu
+Bash
+42 Zürich

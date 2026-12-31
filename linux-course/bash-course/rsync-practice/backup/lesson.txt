@@ -1,0 +1,3 @@
+I am learning rsync
+ I am practicing file synchronization
+rsync makes backup easier
